@@ -15,7 +15,4 @@ Images are converted to grayscale, resized to 64×64, normalized to [0, 1], and 
 ### Crossing candidates
 The detector applies inverted Otsu thresholding, skeletonization, 8-neighbour graph construction, and degree-based candidate detection with spatial de-duplication. The output is a candidate count, not a mathematical proof of the knot's crossing number.
 
-## Original code and reproducibility
-
-Both original scripts and all image data remain in their original directories. The modular implementation avoids running training or interactive prompts merely by importing modules. It is a cleaned port, not guaranteed to reproduce the exact legacy numerical output; see [reproducibility notes](docs/REPRODUCIBILITY.md).
 
